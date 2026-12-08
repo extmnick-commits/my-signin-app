@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">ACM circular logo</title>
+  <circle cx="512" cy="512" r="448" fill="#fff"/>
+  <circle cx="512" cy="512" r="354" fill="#111820"/>
+  <circle cx="512" cy="512" r="318" fill="#4d7ee5"/>
+  <text x="512" y="550" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="184" font-weight="700" letter-spacing="25" text-anchor="middle">ACM</text>
+  <path d="M 274 601 H 750" fill="none" stroke="#fff" stroke-width="12"/>
+</svg>
